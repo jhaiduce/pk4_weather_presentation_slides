@@ -1,0 +1,13 @@
+a { color: #8395c1;}
+.attribution, .attribution_overlay {
+    font-size: 12px;
+    text-align: right;
+}
+
+.attribution_overlay {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    padding-right:5px;
+    color: white;
+}
